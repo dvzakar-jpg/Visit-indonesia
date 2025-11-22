@@ -1,0 +1,311 @@
+/* RESET DASAR */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  background-color: #f7f7f7;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* HEADER & NAVIGASI */
+header {
+  background-color: #008080; /* Hijau Teal yang elegan */
+  color: white;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.8em;
+  font-weight: 800;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+}
+
+header ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+  border-radius: 4px;
+}
+
+header ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* HERO SECTION (HOMEPAGE) */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("WhatsApp\ Image\ 2025-11-21\ at\ 13.44.31.jpeg") no-repeat center
+      center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h2 {
+  font-size: 4em;
+  margin-bottom: 10px;
+  font-weight: 800;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero-content p {
+  font-size: 1.5em;
+  margin-bottom: 30px;
+  font-weight: 300;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: #ff4500;
+  color: white;
+  text-decoration: none;
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+  background-color: #e63e00;
+  transform: translateY(-2px);
+}
+
+/* SECTION UMUM */
+section {
+  padding: 80px 0;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 50px;
+  color: #008080;
+  font-weight: 800;
+}
+
+h3 {
+  font-size: 2em;
+  margin-bottom: 15px;
+  color: #ff4500;
+  font-weight: 600;
+}
+
+/* INTRO SECTION */
+.intro {
+  text-align: center;
+  background-color: white;
+}
+
+.intro p {
+  font-size: 1.1em;
+  margin-bottom: 40px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* DESTINATIONS SECTION */
+.destinations {
+  background-color: #e6f7f7; /* Warna latar belakang lembut */
+}
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 1.5em;
+  color: #008080;
+  margin: 15px 0 5px 0;
+  padding: 0 20px;
+}
+
+.card p {
+  padding: 0 20px 20px 20px;
+  color: #555;
+}
+
+/* CULINARY SECTION */
+.culinary h2 {
+  color: #ff4500;
+}
+
+.culinary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.food-item {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.food-item img {
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 20px;
+}
+
+.food-item h4 {
+  font-size: 1.3em;
+  color: #008080;
+  margin-bottom: 5px;
+}
+
+/* CULTURE SECTION */
+.culture {
+  background-color: #f0f0f0;
+}
+
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.info-box {
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  border-left: 5px solid #ff4500;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.info-box h3 {
+  margin-top: 0;
+  color: #333;
+  font-size: 1.4em;
+}
+
+.info-box p {
+  font-size: 0.95em;
+}
+
+/* FOOTER */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9em;
+}
+
+/* MEDIA QUERIES (RESPONSIVE DESIGN) */
+@media (max-width: 768px) {
+  header .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header ul {
+    margin-top: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  header ul li a {
+    padding: 8px 12px;
+    font-size: 0.9em;
+  }
+
+  .hero {
+    height: 70vh;
+  }
+
+  .hero-content h2 {
+    font-size: 2.5em;
+  }
+
+  .hero-content p {
+    font-size: 1.2em;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr; /* Satu kolom untuk mobile */
+  }
+
+  .food-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .food-item img {
+    margin: 0 0 15px 0;
+    width: 100%;
+    height: 180px;
+  }
+
+  h2 {
+    font-size: 2em;
+  }
+}
